@@ -55,7 +55,7 @@ export const skills = [
       { name: "OpenAI", image: "https://www.vectorlogo.zone/logos/openai/openai-icon.svg" },
       { name: "RAG", image: "https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" },
     ],
-  }
+  },
   {
     title: "Databases",
     skills: [
