@@ -1,8 +1,8 @@
 export const Bio = {
   name: "Sumant Rai",
-  roles: ["Staff Software Engineer", "Java Developer", "Solution Architect", "Tech Lead"],
+  roles: ["Staff Software Engineer", "Solution Engineer", "Solution Architect", "Tech Lead"],
   description:
-    "Seasoned Staff Software Engineer with 11+ years of experience in designing and delivering scalable, cloud-native applications using Java, Spring Boot, and modern DevOps practices on AWS and Azure. Adept in microservices architecture, distributed systems, and performance optimization with strong leadership in Agile environments. Proven track record across Retail, FinTech, Government, and Supply Chain domains. Certified AWS Architect and Oracle Java Developer.",
+    "Seasoned Staff Software Engineer with 12+ years of experience in designing and delivering scalable, cloud-native applications using Java 17/21, Spark, Spring Boot, Kafka and modern DevOps practices on AWS and Azure. Adept in microservices architecture, distributed systems, and performance optimization with strong leadership in Agile environments. Proven track record across Retail, FinTech, Government, and Supply Chain domains. Certified AWS Architect and Oracle Java Developer.",
   github: "",
   resume:
     "https://drive.google.com/file/d/1HuO8_ramDP9U_9mS8tqaBPeK16SudXPY/view?usp=drive_link",
@@ -18,6 +18,7 @@ export const skills = [
       { name: "Java 17", image: "https://www.vectorlogo.zone/logos/java/java-icon.svg" },
       { name: "Java 21", image: "https://www.vectorlogo.zone/logos/java/java-icon.svg" },
       { name: "Python", image: "https://www.vectorlogo.zone/logos/python/python-icon.svg" },
+      { name: "Spark", image: "https://spark.apache.org/images/spark-logo-rev.svg" },
       { name: "gRPC", image: "https://grpc.io/img/logos/grpc-icon.svg" },
     ],
   },
@@ -43,6 +44,18 @@ export const skills = [
       { name: "Jenkins", image: "https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" },
     ],
   },
+  {
+    title: "Prompt Engineering & Agentic GenAI",
+    skills: [
+      { name: "Prompt Engineering", image: "https://www.vectorlogo.zone/logos/openai/openai-icon.svg" },
+      { name: "Generative AI", image: "https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" },
+      { name: "AI Agents", image: "https://www.vectorlogo.zone/logos/langchain/langchain-icon.svg" },
+      { name: "LangChain", image: "https://raw.githubusercontent.com/devicons/devicon/master/icons/langchain/langchain-original.svg" },
+      { name: "LangGraph", image: "https://raw.githubusercontent.com/langchain-ai/langgraph/main/docs/static/img/langgraph.png" },
+      { name: "OpenAI", image: "https://www.vectorlogo.zone/logos/openai/openai-icon.svg" },
+      { name: "RAG", image: "https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" },
+    ],
+  }
   {
     title: "Databases",
     skills: [
@@ -95,22 +108,14 @@ export const experiences = [
     desc: "Developed subscription and registry services. Enhanced order management by integrating with fraud systems and publishing data to ODS for analytics.",
     skills: ["Java 8", "Spring Boot", "Kafka", "Splunk", "Docker", "Jenkins"],
   },
-  {
-    id: 3,
-    role: "Technology Consultant",
-    company: "Deloitte Digital (USI)",
-    date: "Apr 2017 – Dec 2018",
-    desc: "Built ticketing and identity microservices. Delivered IoT-based manufacturing solutions using RFID, OpenCV, and ThingWorx.",
-    skills: ["Java", "Spring Boot", "MongoDB", "AWS", "OpenCV", "RFID", "IoT"],
-  },
-  {
-    id: 4,
-    role: "Software Developer",
-    company: "Hindustan Unilever",
-    date: "Jul 2014 – Apr 2017",
-    desc: "Developed B2B RS Unify solution including sales reporting and claim modules. Integrated Jasper Reports and POI for document generation.",
-    skills: ["Java", "J2EE", "Oracle", "Jasper Reports", "Apache POI"],
-  },
+{
+id: 3,
+role: "Technology Consultant",
+company: "Deloitte Digital (USI)",
+date: "Dec 2014 – Nov 2018",
+desc: "Developed couple of Spring Boot microservices for VMware's HelpNow+ platform, contributing to scalable and maintainable enterprise services. Delivered Industrial IoT solutions for Pactiv using sensors, OpenCV, RFID, and ThingWorx to improve manufacturing visibility. Contributed to Amtrak's Identity Provider, implementing authentication, session management, and user profile services. Optimized Java applications through JVM tuning, thread analysis, memory leak detection, and database optimization. Supported production systems with a focus on 99.9% availability, SLA adherence, incident resolution, and end-to-end delivery across enterprise platforms.",
+skills: ["Java 8", "Spring", "Spring Boot", "Hibernate", "Microservices", "J2EE", "AWS", "Kafka", "RabbitMQ", "MongoDB", "Druid", "Redis", "Oracle DB", "ThingWorx", "OpenCV", "RFID", "IoT"],
+}
 ];
 
 export const education = [
@@ -155,7 +160,7 @@ export const certifications = [
   {
     id: 3,
     school: "The Open Group",
-    date: "2024",
+    date: "2026",
     desc: "TOGAF® 9 Certified – Enterprise Architecture",
     degree: "TOGAF® 9 Certified – Enterprise Architecture",
   },
